@@ -1,0 +1,16 @@
+{
+  "id": 14,
+  "category": "Deobfuscation",
+  "name": "Free Python Obfuscator",
+  "description": "https://freecodingtools.org/tools/obfuscator/python isn't that great for obfuscating my top secret code, or is it ?",
+  "hint": "",
+  "flag": "CHEF{fr33_0bfu5c4t0r_1s_n0t_th4t_gr34t}",
+  "challengeFiles": [
+    {
+      "name": "Challenge Package",
+      "file": "python_obfuscator.zip",
+      "description": "Obfuscated python script"
+    }
+  ],
+  "validationFile": "python_obfuscator.bin"
+}

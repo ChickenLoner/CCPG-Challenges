@@ -1,0 +1,16 @@
+{
+  "id": 15,
+  "category": "Deobfuscation",
+  "name": "Arithmetic Obfuscation",
+  "description": "Math shouldnt be this hard",
+  "hint": "",
+  "flag": "CHEF{1s_it_m4Th_0r_just_m3th?}",
+  "challengeFiles": [
+    {
+      "name": "Challenge Package",
+      "file": "arithmetic_obfuscation.zip",
+      "description": "Obfuscated powershell script"
+    }
+  ],
+  "validationFile": "arithmetic_obfuscation.bin"
+}

@@ -1,0 +1,16 @@
+{
+  "id": 13,
+  "category": "Reversing",
+  "name": "DNS Exfil AES",
+  "description": "DNS Exfile is easy they said, just use AES and send the data to a domain. But they didn't say it would be this hard.",
+  "hint": "",
+  "flag": "CHEF{d474_3x1l_1s_n0t_34sy}",
+  "challengeFiles": [
+    {
+      "name": "Challenge Package",
+      "file": "dns_exfil.zip",
+      "description": "Exfiltration script and sample data"
+    }
+  ],
+  "validationFile": "dns_exfil_validation.bin"
+}
