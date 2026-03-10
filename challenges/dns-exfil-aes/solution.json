@@ -1,0 +1,80 @@
+[
+  {
+    "op": "Fork",
+    "args": [
+      "\\n",
+      "",
+      false
+    ]
+  },
+  {
+    "op": "Regular expression",
+    "args": [
+      "User defined",
+      "([A-Za-z0-9_-]{30,})",
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      "List capture groups"
+    ]
+  },
+  {
+    "op": "From Base64",
+    "args": [
+      "A-Za-z0-9-_",
+      true,
+      false
+    ]
+  },
+  {
+    "op": "To Hex",
+    "args": [
+      "None",
+      0
+    ]
+  },
+  {
+    "op": "Register",
+    "args": [
+      "(.{32})",
+      true,
+      false,
+      false
+    ]
+  },
+  {
+    "op": "Drop bytes",
+    "args": [
+      0,
+      32,
+      false
+    ]
+  },
+  {
+    "op": "AES Decrypt",
+    "args": [
+      {
+        "option": "UTF8",
+        "string": "BootcampSecureKe"
+      },
+      {
+        "option": "Hex",
+        "string": "$R0"
+      },
+      "CBC",
+      "Hex",
+      "Raw",
+      {
+        "option": "Hex",
+        "string": ""
+      },
+      {
+        "option": "Hex",
+        "string": ""
+      }
+    ]
+  }
+]

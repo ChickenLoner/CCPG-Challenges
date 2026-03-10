@@ -1,0 +1,55 @@
+[
+  {
+    "op": "Label",
+    "args": [
+      "Begin"
+    ]
+  },
+  {
+    "op": "Regular expression",
+    "args": [
+      "User defined",
+      "b'([a-zA-Z0-9/+-=]*)'",
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      "List capture groups"
+    ]
+  },
+  {
+    "op": "Reverse",
+    "args": [
+      "Character"
+    ]
+  },
+  {
+    "op": "From Base64",
+    "args": [
+      "A-Za-z0-9+/=",
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Zlib Inflate",
+    "args": [
+      0,
+      0,
+      "Adaptive",
+      false,
+      false
+    ]
+  },
+  {
+    "op": "Conditional Jump",
+    "args": [
+      "exec",
+      false,
+      "Begin",
+      1000
+    ]
+  }
+]

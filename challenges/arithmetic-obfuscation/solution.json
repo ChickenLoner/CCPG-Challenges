@@ -1,0 +1,136 @@
+[
+  {
+    "op": "Regular expression",
+    "args": [
+      "User defined",
+      "\\[char\\]\\(([0-9+-\\\\]+)\\)",
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      "List capture groups"
+    ]
+  },
+  {
+    "op": "Fork",
+    "args": [
+      "\\n",
+      "\\n",
+      false
+    ]
+  },
+  {
+    "op": "Subsection",
+    "args": [
+      "[0-9]+\\+[0-9]+",
+      true,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Find / Replace",
+    "args": [
+      {
+        "option": "Regex",
+        "string": "\\+"
+      },
+      " ",
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Sum",
+    "args": [
+      "Space"
+    ]
+  },
+  {
+    "op": "Merge",
+    "args": [
+      true
+    ]
+  },
+  {
+    "op": "Subsection",
+    "args": [
+      "[0-9]+-[0-9]+",
+      true,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Find / Replace",
+    "args": [
+      {
+        "option": "Regex",
+        "string": "-"
+      },
+      " ",
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Subtract",
+    "args": [
+      "Space"
+    ]
+  },
+  {
+    "op": "Merge",
+    "args": [
+      true
+    ]
+  },
+  {
+    "op": "Subsection",
+    "args": [
+      "[0-9]+/[0-9]+",
+      true,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Find / Replace",
+    "args": [
+      {
+        "option": "Regex",
+        "string": "/"
+      },
+      " ",
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  {
+    "op": "Divide",
+    "args": [
+      "Space"
+    ]
+  },
+  {
+    "op": "Merge",
+    "args": [
+      true
+    ]
+  },
+  {
+    "op": "From Decimal",
+    "args": [
+      "Line feed",
+      true
+    ]
+  }
+]
